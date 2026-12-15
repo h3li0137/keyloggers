@@ -1,61 +1,46 @@
-# Projeto: Keyloggers em Python
+# Keyloggers em Python — Estudo Educacional
 
-Este repositório contém dois keyloggers desenvolvidos em Python com diferentes abordagens para captura e armazenamento de dados.
+Repositório de estudo sobre o funcionamento de keyloggers em Python, criado para fins de aprendizado em segurança da informação: entender como esse tipo de programa captura entradas do teclado ajuda a reconhecer, detectar e se proteger contra ele.
 
-## Keylogger com Envio por E-mail
+> ⚠️ **Aviso legal e ético:** este material é exclusivamente educacional e deve ser estudado apenas no seu próprio computador ou em ambiente de laboratório autorizado. Capturar as teclas de outra pessoa sem consentimento explícito é ilegal e antiético. Não utilize este código contra terceiros.
 
-Este script registra as teclas pressionadas e envia os dados capturados para um e-mail especificado.
+## O que há neste repositório
 
-### Funcionalidades
-- Captura de teclas usando `pynput`
-- Reconhecimento de teclas especiais (espaço, enter, backspace)
-- Envio automático por e-mail usando `smtplib` e `email.mime`
-- Agendamento recorrente com `threading.Timer`
+| Arquivo | Descrição |
+| --- | --- |
+| `code keylogger_email` | Script de estudo que registra teclas com `pynput` e demonstra o envio dos dados por e-mail com `smtplib` |
+| `code keylloger` | Script de estudo que registra teclas com `pynput` e salva os dados localmente em arquivo de texto |
 
-### Requisitos
+Ambos foram escritos durante os estudos de Python e segurança, sem estrutura de pacote e sem extensão `.py` nos nomes dos arquivos.
+
+## Conceitos estudados
+
+- Captura de eventos de teclado com a biblioteca `pynput`
+- Tratamento de teclas especiais (espaço, enter, backspace, esc)
+- Escrita de registros em arquivo de texto com codificação UTF-8
+- Envio de e-mail com `smtplib` e `email.mime`
+- Agendamento de tarefas recorrentes com `threading.Timer`
+
+## Como se proteger desse tipo de ameaça
+
+Entender o mecanismo é o primeiro passo para a defesa. Boas práticas incluem:
+
+- Manter o sistema operacional e os aplicativos atualizados
+- Usar antivírus/antimalware ativo e confiável
+- Baixar programas apenas de fontes oficiais e verificar o que está sendo instalado
+- Desconfiar de anexos e links inesperados, mesmo de remetentes conhecidos
+- Usar autenticação em dois fatores, para que uma senha capturada não baste para acessar suas contas
+- Em situações sensíveis, preferir gerenciadores de senha com preenchimento automático a digitar credenciais
+
+## Requisitos dos scripts de estudo
+
 - Python 3.x
-- Bibliotecas:
-  - `pynput`
-  - `smtplib`
-  - `email`
+- Biblioteca `pynput` (as demais, `smtplib` e `email`, fazem parte da biblioteca padrão)
 
-## Keylogger Local (Arquivo TXT)
+## Status
 
-Este script registra as teclas pressionadas e salva os dados localmente em um arquivo `log.txt`.
+Projeto de estudo concluído e mantido apenas como registro de aprendizado em segurança da informação.
 
-### Funcionalidades
-- Captura de teclas usando `pynput`
-- Ignora teclas modificadoras como Shift, Ctrl, Alt, etc.
-- Reconhecimento de teclas especiais (espaço, enter, esc)
-- Armazenamento em arquivo `.txt` com codificação UTF-8
+## Autor
 
-### Requisitos
-- Python 3.x
-- Biblioteca:
-  - `pynput`
-
-## Instruções de Instalação
-
-1. Clone o repositório:
-```bash
-git clone https://github.com/h3li0137/keyloggers
-cd seu-repositorio
-no própio code coloque um email e uma senha com verificação de duas etapas
-```
-
-2. Instale as dependências:
-```bash
-pip install pynput
- 
-```
-
-## Aviso Legal
-
-Este projeto é destinado exclusivamente para fins educacionais. O uso de keyloggers pode ser ilegal ou antiético dependendo do contexto. Não utilize este software sem o consentimento explícito do usuário alvo.
-
-## Organização
-- `keylogger_email.py`: Script com envio de dados por e-mail
-- `keylogger_local.py`: Script com armazenamento local em `log.txt`
-
-## Contato
-Para dúvidas ou sugestões, entre em contato pelo GitHub.
+Helio — estudante de Análise e Desenvolvimento de Sistemas (ADS), em busca de oportunidades júnior em tecnologia.
